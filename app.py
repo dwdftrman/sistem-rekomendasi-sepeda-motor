@@ -7,8 +7,7 @@ import streamlit as st
 
 JUDUL = "Sistem Rekomendasi Sepeda Motor Berdasarkan Spesifikasi Mesin"
 DESKRIPSI = (
-    "Isi spesifikasi mesin, lalu model Random Forest menebak jenis motornya "
-    "dan menampilkan motor nyata yang spesifikasinya paling mirip."
+    "Isi spesifikasi mesin."
 )
 
 st.set_page_config(page_title=JUDUL, layout="centered")
