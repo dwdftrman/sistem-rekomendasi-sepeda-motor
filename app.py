@@ -57,7 +57,7 @@ if st.button("Rekomendasikan", type="primary"):
     top3 = sorted(zip(info["kelas"], proba), key=lambda x: -x[1])[:3]
     for nama_kelas, p in top3:
         st.write(f"{nama_kelas}: {p:.0%}")
-    st.caption("Skor adalah keluaran model, bukan probabilitas pasti.")
+    st.caption(".")
 
     st.subheader("Motor serupa")
     cocok = ref[ref[info["target"]] == jenis].dropna(subset=kol_angka).copy()
