@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-JUDUL = "Prediksi Jenis Sepeda Motor Berdasarkan Spesifikasi Mesin Menggunakan Perbandingan Logistic Regression, SVM, dan Random Forest"
+JUDUL = "Prediksi Jenis Sepeda Motor Berdasarkan Spesifikasi Mesin"
 DESKRIPSI = (
     "Isi spesifikasi mesin."
 )
